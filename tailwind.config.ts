@@ -18,6 +18,9 @@ export default {
       accent: 'var(--color-accent)',
       teal: 'var(--color-teal)',
       error: 'var(--color-error)',
+      coral: 'var(--color-coral)',
+      sky: 'var(--color-sky)',
+      mint: 'var(--color-mint)',
       google: {
         bg: 'var(--google-bg)',
         border: 'var(--google-border)',

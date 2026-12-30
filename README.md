@@ -2,7 +2,7 @@
 hackathon project 
 
 
-## TeamForge web app
+## Web app
 
 React + TypeScript + Vite + Tailwind CSS. Auth is mocked; there is no backend yet.
 
@@ -25,6 +25,7 @@ To preview failures, open `/login?mock=google-cancelled` or `/login?mock=network
 | `src/styles/tokens.css` | Design tokens, mapped to utilities in `tailwind.config.ts` |
 | `src/components/ui/` | Reusable components, all shown at `/styleguide` |
 | `src/layouts/AuthLayout.tsx` | Shell for sign-in, sign-up and password reset |
+| `src/intro/` | Opening animation, played when the app loads on the sign-in page |
 | `src/config/brand.ts` | Product name and tagline |
 | `src/services/auth/` | Auth contract, mock and backend stubs |
 
