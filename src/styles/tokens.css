@@ -1,0 +1,38 @@
+/* Single source of truth for the design system. Preview at /styleguide. */
+:root {
+  /* Color */
+  --color-navy: #14213d;
+  --color-navy-soft: #1e2e52;
+  --color-paper: #f6f4ee;
+  --color-paper-alt: #eae6dc;
+  --color-surface: #fbfaf6;
+  --color-border: #d8d2c4;
+  --color-text-muted: #4a5568;
+  --color-text-on-dark-muted: #bfcad9;
+  --color-accent: #e0a526;
+  --color-teal: #19665f;
+  --color-error: #b42318;
+
+  /* Google's own button colors, fixed by their branding guidelines.
+     Only GoogleButton may use these. */
+  --google-bg: #ffffff;
+  --google-border: #747775;
+  --google-text: #1f1f1f;
+
+  /* Typography */
+  --font-heading: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --text-display: 3rem; /* 48px */
+  --text-title: 2rem; /* 32px */
+  --text-subtitle: 1.25rem; /* 20px */
+  --text-body: 1rem; /* 16px */
+  --text-small: 0.875rem; /* 14px */
+
+  /* Shape */
+  --radius-control: 12px;
+  --radius-card: 20px;
+
+  /* Focus */
+  --focus-width: 3px;
+  --focus-offset: 2px;
+}
