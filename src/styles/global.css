@@ -35,21 +35,37 @@
   }
 }
 
-@layer components {
-  .gap-candidate {
-    animation: gap-approach 900ms 300ms ease-out both;
+/* Bridge illustration: stones settle in, then the keystone drops into the gap. */
+.bridge-stone {
+  animation: stone-settle 500ms calc(var(--order) * 90ms) ease-out backwards;
+}
+
+.bridge-keystone {
+  animation: keystone-drop 700ms 650ms cubic-bezier(0.3, 1.4, 0.6, 1) backwards;
+}
+
+/* The page is inert while the intro plays; hold the bridge until it ends. */
+[inert] :is(.bridge-stone, .bridge-keystone) {
+  animation-play-state: paused;
+}
+
+@keyframes stone-settle {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
   }
 }
 
-@keyframes gap-approach {
+@keyframes keystone-drop {
   from {
     opacity: 0;
-    transform: translateX(28px);
+    transform: translateY(-70px);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .gap-candidate {
+  .bridge-stone,
+  .bridge-keystone {
     animation: none;
   }
 }

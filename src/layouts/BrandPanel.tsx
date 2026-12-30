@@ -1,6 +1,6 @@
 import { Wordmark } from '../components/Wordmark'
 import { BRAND } from '../config/brand'
-import { GapIllustration } from './GapIllustration'
+import { BridgeIllustration } from './BridgeIllustration'
 
 /** Desktop only; AuthLayout shows a compact header on smaller screens. */
 export function BrandPanel() {
@@ -21,7 +21,7 @@ export function BrandPanel() {
         </p>
         <p className="mt-5 max-w-md text-on-dark-muted">{BRAND.supportingLine}</p>
       </div>
-      <GapIllustration />
+      <BridgeIllustration />
     </aside>
   )
 }

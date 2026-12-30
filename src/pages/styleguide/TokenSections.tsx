@@ -1,3 +1,4 @@
+import { LogoMark } from '../../components/LogoMark'
 import { Section, Specimen } from './Section'
 
 const colors = [
@@ -12,6 +13,9 @@ const colors = [
   { name: 'accent', hex: '#E0A526', use: 'Highlights, focus. Text on navy only', swatch: 'bg-accent' },
   { name: 'teal', hex: '#19665F', use: 'Links, success', swatch: 'bg-teal' },
   { name: 'error', hex: '#B42318', use: 'Errors', swatch: 'bg-error' },
+  { name: 'coral', hex: '#F58A6C', use: 'Illustration. Text on it is navy', swatch: 'bg-coral' },
+  { name: 'sky', hex: '#7DB8EE', use: 'Illustration. Text on it is navy', swatch: 'bg-sky' },
+  { name: 'mint', hex: '#6FCBB0', use: 'Illustration. Text on it is navy', swatch: 'bg-mint' },
 ]
 
 const typeScale = [
@@ -35,6 +39,17 @@ const spacing = [
 export function TokenSections() {
   return (
     <>
+      <Section title="Logo" note="A bridge completed by its keystone: the missing teammate.">
+        <div className="flex gap-4">
+          <div className="rounded-card border border-border bg-surface p-6">
+            <LogoMark className="h-20 w-20" />
+          </div>
+          <div className="rounded-card bg-navy p-6 text-paper">
+            <LogoMark className="h-20 w-20" />
+          </div>
+        </div>
+      </Section>
+
       <Section title="Color">
         <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {colors.map(({ name, hex, use, swatch }) => (
